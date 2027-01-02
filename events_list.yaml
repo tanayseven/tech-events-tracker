@@ -2,7 +2,7 @@
   name: PyCon India
 - url: https://gopherconindia.org/
   name: GopherCon India
-- url: https://{year}.pyconfhyd.org/
+- url: https://2026.pyconfhyd.org/
   name: PyConF Hyderabad
 - url: https://events.linuxfoundation.org/open-source-summit-india/
   name: Open Source Summit India
@@ -50,7 +50,7 @@
   name: Google DevFest India
 - url: https://community.cncf.io
   name: Kubernetes Community Days India
-- url: https://rubyconf.in/
+- url: https://rubyconferences.org/
   name: RubyConf India
 - url: https://hasgeek.com/rootconf/
   name: Rootconf
@@ -172,7 +172,7 @@
   name: JSConf
 - url: https://pycon.org
   name: PyCon US
-- url: https://ep{year}.europython.eu
+- url: https://www.europython-society.org/europython/
   name: EuroPython
 - url: https://rustconf.com
   name: RustConf
